@@ -9,16 +9,17 @@ const VirtualTour: React.FC = () => {
                 <p className="text-lg text-center text-gray-500 mb-12">Explorez chaque détail depuis le confort de votre foyer</p>
                 
                 <div className="bg-white p-4 rounded-2xl shadow-2xl">
-                    <iframe 
-                        width="100%" 
-                        height="600" 
-                        src="https://my.matterport.com/show/?m=eJ3j1oE99rS" 
-                        frameBorder="0" 
-                        allowFullScreen 
-                        allow="vr"
-                        className="rounded-xl"
-                    ></iframe>
+                <iframe
+                    width="100%"
+                    height="600"
+                    src="https://my.matterport.com/show/?m=eJ3j1oE99rS&play=1&brand=0"
+                    frameBorder="0"
+                    allowFullScreen
+                    allow="xr-spatial-tracking; gyroscope; accelerometer"
+                    className="rounded-xl"
+                ></iframe>
                 </div>
+
                 
                 <div className="mt-8 text-center text-gray-600">
                     <p>Pour une expérience optimale, cliquez sur l'icône "Plein écran" dans la visite.</p>

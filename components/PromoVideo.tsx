@@ -11,7 +11,7 @@ const PromoVideo: React.FC = () => {
                 <div className="rounded-2xl overflow-hidden shadow-2xl max-w-5xl mx-auto">
                      <video 
                         className="w-full h-full object-cover"
-                        src="https://cdn.coverr.co/videos/coverr-a-modern-house-on-a-sunny-day-5433/1080p.mp4" 
+                        src="assets/video1.mp4" 
                         autoPlay 
                         loop 
                         muted 
